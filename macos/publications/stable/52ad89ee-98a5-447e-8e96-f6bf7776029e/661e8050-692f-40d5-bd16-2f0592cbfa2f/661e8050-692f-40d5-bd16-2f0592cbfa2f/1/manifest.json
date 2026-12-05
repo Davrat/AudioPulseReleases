@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "52ad89ee-98a5-447e-8e96-f6bf7776029e",
+  "operationId": "661e8050-692f-40d5-bd16-2f0592cbfa2f",
+  "publicationRevision": 1,
+  "sourceProfileId": "global_only",
+  "artifactManifestSha256": "1f0911184773bc80fd1d1226ed6a0eba5e2a5d96eb6bfb29907aa351d6759836",
+  "requiredSourceIds": [
+    "github",
+    "aws"
+  ],
+  "feeds": [
+    {
+      "sourceId": "github",
+      "operationId": "661e8050-692f-40d5-bd16-2f0592cbfa2f",
+      "publicationRevision": 1,
+      "immutableFeedUrl": "https://raw.githubusercontent.com/Davrat/AudioPulseReleases/cac153e5bdf5fcf232d6f1cd958983fab7daed87/macos/stable/appcast.xml",
+      "immutableFeedIdentity": "commit:cac153e5bdf5fcf232d6f1cd958983fab7daed87:path:macos/stable/appcast.xml",
+      "feedSha256": "8b8b52df2b079cd37a136a89be5a0a1857b8b5da59ac785ec78185224a5f5ba4",
+      "activeFeedUrl": "https://raw.githubusercontent.com/Davrat/AudioPulseReleases/updates-stable/macos/stable/appcast.xml",
+      "activeFeedIdentity": "ref:refs/heads/updates-stable:commit:cac153e5bdf5fcf232d6f1cd958983fab7daed87",
+      "previousActiveFeedIdentity": null,
+      "checkedAtUtc": "2026-12-05T03:50:06.831Z",
+      "isAvailable": true,
+      "isVisibleToAllSupportedClients": true,
+      "safeErrorCode": null
+    },
+    {
+      "sourceId": "aws",
+      "operationId": "661e8050-692f-40d5-bd16-2f0592cbfa2f",
+      "publicationRevision": 1,
+      "immutableFeedUrl": "https://d383pscuvh4gcm.cloudfront.net/macos/stable/feeds/52ad89ee-98a5-447e-8e96-f6bf7776029e/1/appcast.xml",
+      "immutableFeedIdentity": "aws:audiopulse-prod-macos-updates-updatesbucket-cm1euj4arziv:macos/stable/feeds/52ad89ee-98a5-447e-8e96-f6bf7776029e/1/appcast.xml:version:9OBEJdCjY3UAOXWiQLRvOvN7C9dkAGpb:etag:\"bd1e860975315d47ec06b9b835205fb3\"",
+      "feedSha256": "b313dd51a6332097fa0896982ccb79d3dca8f40b9f4a83a0b7f168ddc5af6a98",
+      "activeFeedUrl": "https://d383pscuvh4gcm.cloudfront.net/macos/stable/appcast.xml",
+      "activeFeedIdentity": "aws:audiopulse-prod-macos-updates-updatesbucket-cm1euj4arziv:macos/stable/appcast.xml:version:1RBU5TEXYtyUreAzsa8niLUX4PUvgg9Q:etag:\"bd1e860975315d47ec06b9b835205fb3\"",
+      "previousActiveFeedIdentity": null,
+      "checkedAtUtc": "2026-12-05T03:50:38.106Z",
+      "isAvailable": true,
+      "isVisibleToAllSupportedClients": true,
+      "safeErrorCode": null
+    }
+  ]
+}
